@@ -22,7 +22,7 @@ netyrds = (netyrds - mymean)/std
 #Learning 
 
 
-learning_rates = [3]
+learning_rates = [0.001, 0.01, 0.1, 0.5, 1,3 ]
 
 iterations = 1000
 m = len(wins)
